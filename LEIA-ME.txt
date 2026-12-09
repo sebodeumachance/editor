@@ -1,0 +1,2 @@
+EDITOR SEBO V03
+Hospedagem: publique todos os arquivos desta pasta na raiz de um site estático HTTPS. O index.html é a página inicial. Não publique fotografias de livros no servidor. Abra o endereço no celular e computador. Android: menu do navegador, adicionar à tela inicial. iPhone: Safari, Compartilhar, Adicionar à Tela de Início. Após primeiro acesso online, o service worker armazena os recursos para uso offline. O compartilhamento depende do navegador e dos aplicativos instalados; se indisponível, salve PNG e abra Instagram. Não há publicação automática.
